@@ -190,7 +190,7 @@ function App() {
             <textarea name="message" value={message} onChange={(e) => setMessage(e.target.value)}
                   className={`w-full min-h-50 border border-[hsl(187,24%,22%)] rounded-md py-3 hover:outline hover:outline-green-700
                             cursor-pointer focus:border-green-700 focus:outline focus:outline-green-700 px-5 resize-none
-                            ${errors.firstName ? "outline outline-red-500 focus:border-red-500 mb-0 border-transparent" : "border-[hsl(187,24%,22%)] mb-4"}`}
+                            ${errors.firstName ? "outline outline-red-500 focus:border-red-500 mb-0 border-transparent" : "border-[hsl(187,24%,22%)]"}`}
                   />
             {errors.message && (
               <p className="text-red-600 text-sm lg:text-[1rem] ml-1">{errors.message}</p>
@@ -201,8 +201,8 @@ function App() {
           <div className="flex flex-col relative mb-7 lg:text-xl">
             <div className="flex text-center lg:gap-3">
               <label className="flex items-center relative">
-                <input type="checkbox" name="consent" value={consent} className="peer appearance-none border w-4 h-4 lg:w-6 lg:h-6 checked:bg-green-900 m-auto"
-                      onChange={(e) => setConsent(e.target.value)}/>
+                <input type="checkbox" name="consent" checked={consent} className="peer appearance-none border w-4 h-4 lg:w-6 lg:h-6 checked:bg-green-900 m-auto"
+                      onChange={(e) => setConsent(e.target.checked)}/>
                 <span className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white
                                 opacity-0 peer-checked:opacity-100  transition-opacity duration-200 text-[12px]" >✓</span>
               </label>
